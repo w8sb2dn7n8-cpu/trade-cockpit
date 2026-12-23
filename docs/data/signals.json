@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T03:18:49.474631+00:00",
+  "generated_at": "2026-12-23T02:16:00.015486+00:00",
   "market_filter": {
     "spy_price": 731.48,
     "spy_sma200": 731.88,
     "spy_momentum_6m_pct": 0.3,
     "risk_on": false
   },
-  "fx_eur_usd": 1.0691,
+  "fx_eur_usd": 1.0697,
   "universe_count": 504,
   "crypto_count": 4,
   "top_candidates": [
@@ -23,7 +23,7 @@
       "name": "Moderna",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 229.79,
+      "price_eur": 229.64,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500.",
       "earnings_soon": false,
@@ -44,7 +44,7 @@
       "name": "Okta, Inc.",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 209.74,
+      "price_eur": 209.61,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500.",
       "earnings_soon": false,
@@ -65,7 +65,7 @@
       "name": "Everpure",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 128.31,
+      "price_eur": 128.23,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500.",
       "earnings_soon": false,
@@ -86,7 +86,7 @@
       "name": "SharkNinja",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 236.99,
+      "price_eur": 236.84,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500.",
       "earnings_soon": false,
@@ -107,7 +107,7 @@
       "name": "Charles River Laboratories",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 327.46,
+      "price_eur": 327.25,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500.",
       "earnings_soon": false,
@@ -128,7 +128,7 @@
       "name": "Palantir Technologies",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 193.67,
+      "price_eur": 193.54,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500.",
       "earnings_soon": false,
@@ -149,7 +149,7 @@
       "name": "PTC Inc.",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 183.87,
+      "price_eur": 183.75,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500.",
       "earnings_soon": false,
@@ -170,7 +170,7 @@
       "name": "Palo Alto Networks",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 461.4,
+      "price_eur": 461.1,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500.",
       "earnings_soon": false,
@@ -191,7 +191,7 @@
       "name": "Regeneron Pharmaceuticals",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 963.33,
+      "price_eur": 962.71,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500.",
       "earnings_soon": false,
@@ -212,7 +212,7 @@
       "name": "IQVIA",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 254.43,
+      "price_eur": 254.27,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500.",
       "earnings_soon": false,
@@ -224,37 +224,18 @@
   "crypto_candidates": [
     {
       "symbol": "ETH-USD",
-      "price_usd": 1508.43,
-      "sma50": 1722.39,
-      "sma200": 2036.9,
-      "rsi14": 46.1,
-      "atr14": 95.58,
-      "momentum_pct": -21.1,
-      "rel_strength_pct": -21.4,
-      "dist_to_sma50_pct": -12.4,
+      "price_usd": 1510.83,
+      "sma50": 1707.17,
+      "sma200": 2036.43,
+      "rsi14": 46.7,
+      "atr14": 94.19,
+      "momentum_pct": -21.2,
+      "rel_strength_pct": -21.5,
+      "dist_to_sma50_pct": -11.5,
       "name": "Ethereum",
       "sector": "Krypto",
       "asset_class": "krypto",
-      "price_eur": 1410.99,
-      "cluster": "D",
-      "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum.",
-      "commentary_pro": null,
-      "commentary_con": null
-    },
-    {
-      "symbol": "SOL-USD",
-      "price_usd": 58.03,
-      "sma50": 70.34,
-      "sma200": 85.04,
-      "rsi14": 40.0,
-      "atr14": 3.61,
-      "momentum_pct": -23.6,
-      "rel_strength_pct": -23.9,
-      "dist_to_sma50_pct": -17.5,
-      "name": "Solana",
-      "sector": "Krypto",
-      "asset_class": "krypto",
-      "price_eur": 54.28,
+      "price_eur": 1412.32,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum.",
       "commentary_pro": null,
@@ -263,13 +244,13 @@
     {
       "symbol": "XRP-USD",
       "price_usd": 0.76,
-      "sma50": 0.93,
+      "sma50": 0.92,
       "sma200": 1.16,
-      "rsi14": 36.5,
+      "rsi14": 38.3,
       "atr14": 0.04,
-      "momentum_pct": -24.6,
-      "rel_strength_pct": -24.9,
-      "dist_to_sma50_pct": -18.4,
+      "momentum_pct": -23.8,
+      "rel_strength_pct": -24.1,
+      "dist_to_sma50_pct": -16.8,
       "name": "XRP",
       "sector": "Krypto",
       "asset_class": "krypto",
@@ -280,19 +261,38 @@
       "commentary_con": null
     },
     {
+      "symbol": "SOL-USD",
+      "price_usd": 58.4,
+      "sma50": 69.67,
+      "sma200": 85.02,
+      "rsi14": 41.0,
+      "atr14": 3.56,
+      "momentum_pct": -24.2,
+      "rel_strength_pct": -24.5,
+      "dist_to_sma50_pct": -16.2,
+      "name": "Solana",
+      "sector": "Krypto",
+      "asset_class": "krypto",
+      "price_eur": 54.59,
+      "cluster": "D",
+      "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum.",
+      "commentary_pro": null,
+      "commentary_con": null
+    },
+    {
       "symbol": "BTC-USD",
-      "price_usd": 45629.51,
-      "sma50": 58944.4,
-      "sma200": 68719.11,
-      "rsi14": 35.1,
-      "atr14": 2762.89,
-      "momentum_pct": -29.3,
-      "rel_strength_pct": -29.6,
-      "dist_to_sma50_pct": -22.6,
+      "price_usd": 46916.86,
+      "sma50": 58336.29,
+      "sma200": 68645.85,
+      "rsi14": 40.4,
+      "atr14": 2809.78,
+      "momentum_pct": -27.5,
+      "rel_strength_pct": -27.8,
+      "dist_to_sma50_pct": -19.6,
       "name": "Bitcoin",
       "sector": "Krypto",
       "asset_class": "krypto",
-      "price_eur": 42681.84,
+      "price_eur": 43857.88,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum.",
       "commentary_pro": null,
@@ -313,7 +313,7 @@
       "name": "3M",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 173.26,
+      "price_eur": 173.15,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -330,7 +330,7 @@
       "name": "A. O. Smith",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 56.54,
+      "price_eur": 56.51,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -347,7 +347,7 @@
       "name": "Abbott Laboratories",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 98.73,
+      "price_eur": 98.67,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -364,7 +364,7 @@
       "name": "AbbVie",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 268.77,
+      "price_eur": 268.6,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -381,7 +381,7 @@
       "name": "Accenture",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 204.58,
+      "price_eur": 204.45,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -398,7 +398,7 @@
       "name": "Adobe Inc.",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 189.52,
+      "price_eur": 189.4,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -415,7 +415,7 @@
       "name": "Advanced Micro Devices",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 472.32,
+      "price_eur": 472.02,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -432,7 +432,7 @@
       "name": "Aflac",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 106.55,
+      "price_eur": 106.48,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -449,7 +449,7 @@
       "name": "Agilent Technologies",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 174.79,
+      "price_eur": 174.68,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -466,7 +466,7 @@
       "name": "Air Products",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 272.29,
+      "price_eur": 272.11,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -483,7 +483,7 @@
       "name": "Airbnb",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 173.22,
+      "price_eur": 173.11,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -500,7 +500,7 @@
       "name": "Akamai Technologies",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 111.63,
+      "price_eur": 111.56,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -517,7 +517,7 @@
       "name": "Albemarle Corporation",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 78.8,
+      "price_eur": 78.75,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -534,7 +534,7 @@
       "name": "Alexandria Real Estate Equities",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 36.84,
+      "price_eur": 36.81,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -551,7 +551,7 @@
       "name": "Align Technology",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 136.15,
+      "price_eur": 136.06,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -568,7 +568,7 @@
       "name": "Allegion",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 168.78,
+      "price_eur": 168.68,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -585,7 +585,7 @@
       "name": "Alliant Energy",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 65.09,
+      "price_eur": 65.05,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -602,7 +602,7 @@
       "name": "Allstate",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 241.14,
+      "price_eur": 240.98,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -619,7 +619,7 @@
       "name": "Alphabet Inc. (Class A)",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 271.42,
+      "price_eur": 271.24,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -636,7 +636,7 @@
       "name": "Alphabet Inc. (Class C)",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 267.4,
+      "price_eur": 267.23,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -653,7 +653,7 @@
       "name": "Altria",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 70.9,
+      "price_eur": 70.86,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -670,7 +670,7 @@
       "name": "Amazon",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 252.2,
+      "price_eur": 252.04,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -687,7 +687,7 @@
       "name": "Amcor",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 37.98,
+      "price_eur": 37.95,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -704,7 +704,7 @@
       "name": "Ameren",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 100.26,
+      "price_eur": 100.19,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -721,7 +721,7 @@
       "name": "American Electric Power",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 116.04,
+      "price_eur": 115.96,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -738,7 +738,7 @@
       "name": "American Express",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 280.18,
+      "price_eur": 280.0,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -755,7 +755,7 @@
       "name": "American International Group",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 70.42,
+      "price_eur": 70.37,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -772,7 +772,7 @@
       "name": "American Tower",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 186.21,
+      "price_eur": 186.09,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -789,7 +789,7 @@
       "name": "American Water Works",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 141.71,
+      "price_eur": 141.62,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -806,7 +806,7 @@
       "name": "Ameriprise Financial",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 441.81,
+      "price_eur": 441.52,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -823,7 +823,7 @@
       "name": "Ametek",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 225.89,
+      "price_eur": 225.74,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -840,7 +840,7 @@
       "name": "Amgen",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 439.76,
+      "price_eur": 439.48,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -857,7 +857,7 @@
       "name": "Amphenol",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 74.09,
+      "price_eur": 74.05,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -874,7 +874,7 @@
       "name": "Analog Devices",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 344.43,
+      "price_eur": 344.21,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -891,7 +891,7 @@
       "name": "Aon plc",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 299.08,
+      "price_eur": 298.89,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -908,7 +908,7 @@
       "name": "APA Corporation",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 38.18,
+      "price_eur": 38.16,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -925,7 +925,7 @@
       "name": "Apollo Global Management",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 108.53,
+      "price_eur": 108.46,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -942,7 +942,7 @@
       "name": "Apple Inc.",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 319.92,
+      "price_eur": 319.71,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -959,7 +959,7 @@
       "name": "Applied Materials",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 297.22,
+      "price_eur": 297.03,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -976,7 +976,7 @@
       "name": "AppLovin",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 464.11,
+      "price_eur": 463.81,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -993,7 +993,7 @@
       "name": "Aptiv",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 35.16,
+      "price_eur": 35.14,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1010,7 +1010,7 @@
       "name": "Arch Capital Group",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 94.27,
+      "price_eur": 94.21,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -1027,7 +1027,7 @@
       "name": "Archer Daniels Midland",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 57.24,
+      "price_eur": 57.2,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1044,7 +1044,7 @@
       "name": "Ares Management",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 123.25,
+      "price_eur": 123.17,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -1061,7 +1061,7 @@
       "name": "Arista Networks",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 215.77,
+      "price_eur": 215.63,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -1078,7 +1078,7 @@
       "name": "Arthur J. Gallagher & Co.",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 262.29,
+      "price_eur": 262.12,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -1095,7 +1095,7 @@
       "name": "Assurant",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 281.08,
+      "price_eur": 280.9,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -1112,7 +1112,7 @@
       "name": "AT&T",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 22.05,
+      "price_eur": 22.03,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1129,7 +1129,7 @@
       "name": "Atmos Energy",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 152.92,
+      "price_eur": 152.82,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1146,7 +1146,7 @@
       "name": "Autodesk",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 202.02,
+      "price_eur": 201.89,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1163,7 +1163,7 @@
       "name": "Automatic Data Processing",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 287.88,
+      "price_eur": 287.69,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -1180,7 +1180,7 @@
       "name": "AutoZone",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 2743.07,
+      "price_eur": 2741.31,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1197,7 +1197,7 @@
       "name": "Avery Dennison",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 161.32,
+      "price_eur": 161.22,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -1214,7 +1214,7 @@
       "name": "Axon Enterprise",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 416.96,
+      "price_eur": 416.7,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1231,7 +1231,7 @@
       "name": "Baker Hughes",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 44.97,
+      "price_eur": 44.95,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1248,7 +1248,7 @@
       "name": "Ball Corporation",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 58.66,
+      "price_eur": 58.62,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -1265,7 +1265,7 @@
       "name": "Bank of America",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 43.87,
+      "price_eur": 43.84,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1282,7 +1282,7 @@
       "name": "Baxter International",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 24.1,
+      "price_eur": 24.08,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -1299,7 +1299,7 @@
       "name": "Becton Dickinson",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 193.86,
+      "price_eur": 193.74,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -1316,7 +1316,7 @@
       "name": "Berkshire Hathaway",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 540.42,
+      "price_eur": 540.07,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -1333,7 +1333,7 @@
       "name": "Best Buy",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 85.94,
+      "price_eur": 85.89,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -1350,7 +1350,7 @@
       "name": "Biogen",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 278.17,
+      "price_eur": 277.99,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -1367,7 +1367,7 @@
       "name": "BlackRock",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 1045.59,
+      "price_eur": 1044.92,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -1384,7 +1384,7 @@
       "name": "Blackstone Inc.",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 108.14,
+      "price_eur": 108.07,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1401,7 +1401,7 @@
       "name": "Block, Inc.",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 68.77,
+      "price_eur": 68.73,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1418,7 +1418,7 @@
       "name": "Bloom Energy",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 197.11,
+      "price_eur": 196.98,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1435,7 +1435,7 @@
       "name": "BNY Mellon",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 131.0,
+      "price_eur": 130.92,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1452,7 +1452,7 @@
       "name": "Boeing",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 150.77,
+      "price_eur": 150.67,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1469,7 +1469,7 @@
       "name": "Booking Holdings",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 141.48,
+      "price_eur": 141.39,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1486,7 +1486,7 @@
       "name": "Boston Scientific",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 42.6,
+      "price_eur": 42.57,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1503,7 +1503,7 @@
       "name": "Bristol Myers Squibb",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 52.15,
+      "price_eur": 52.12,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1520,7 +1520,7 @@
       "name": "Broadcom",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 373.96,
+      "price_eur": 373.72,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1537,7 +1537,7 @@
       "name": "Broadridge Financial Solutions",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 179.84,
+      "price_eur": 179.72,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -1554,7 +1554,7 @@
       "name": "Brown & Brown",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 68.11,
+      "price_eur": 68.06,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -1571,7 +1571,7 @@
       "name": "Brown–Forman",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 25.52,
+      "price_eur": 25.5,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -1588,7 +1588,7 @@
       "name": "Bunge Global",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 81.85,
+      "price_eur": 81.8,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1605,7 +1605,7 @@
       "name": "BXP, Inc.",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 58.92,
+      "price_eur": 58.88,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -1622,7 +1622,7 @@
       "name": "C.H. Robinson",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 134.84,
+      "price_eur": 134.75,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1639,7 +1639,7 @@
       "name": "Cadence Design Systems",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 301.58,
+      "price_eur": 301.39,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1656,7 +1656,7 @@
       "name": "Camden Property Trust",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 91.42,
+      "price_eur": 91.36,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1673,7 +1673,7 @@
       "name": "Capital One",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 159.36,
+      "price_eur": 159.26,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1690,7 +1690,7 @@
       "name": "Cardinal Health",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 252.73,
+      "price_eur": 252.56,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -1707,7 +1707,7 @@
       "name": "Carnival Corporation",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 29.08,
+      "price_eur": 29.06,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -1724,7 +1724,7 @@
       "name": "Carrier Global",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 46.27,
+      "price_eur": 46.24,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1741,7 +1741,7 @@
       "name": "Carvana",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 75.81,
+      "price_eur": 75.77,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -1758,7 +1758,7 @@
       "name": "Casey's",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 709.01,
+      "price_eur": 708.55,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1775,7 +1775,7 @@
       "name": "Caterpillar Inc.",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 543.88,
+      "price_eur": 543.53,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1792,7 +1792,7 @@
       "name": "Cboe Global Markets",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 344.35,
+      "price_eur": 344.13,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -1809,7 +1809,7 @@
       "name": "CBRE Group",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 126.63,
+      "price_eur": 126.54,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1826,7 +1826,7 @@
       "name": "CDW Corporation",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 172.05,
+      "price_eur": 171.94,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -1843,7 +1843,7 @@
       "name": "Cencora",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 327.52,
+      "price_eur": 327.31,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -1860,7 +1860,7 @@
       "name": "Centene Corporation",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 60.01,
+      "price_eur": 59.97,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -1877,7 +1877,7 @@
       "name": "CenterPoint Energy",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 37.3,
+      "price_eur": 37.28,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1894,7 +1894,7 @@
       "name": "CF Industries",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 103.74,
+      "price_eur": 103.67,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1911,7 +1911,7 @@
       "name": "Charles River Laboratories",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 327.46,
+      "price_eur": 327.25,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -1928,7 +1928,7 @@
       "name": "Charles Schwab Corporation",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 87.97,
+      "price_eur": 87.91,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1945,7 +1945,7 @@
       "name": "Charter Communications",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 163.62,
+      "price_eur": 163.52,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -1962,7 +1962,7 @@
       "name": "Chevron Corporation",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 191.09,
+      "price_eur": 190.97,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -1979,7 +1979,7 @@
       "name": "Chipotle Mexican Grill",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 33.75,
+      "price_eur": 33.73,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -1996,7 +1996,7 @@
       "name": "Chubb Limited",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 332.41,
+      "price_eur": 332.2,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -2013,7 +2013,7 @@
       "name": "Church & Dwight",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 103.21,
+      "price_eur": 103.15,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -2030,7 +2030,7 @@
       "name": "Ciena",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 274.6,
+      "price_eur": 274.42,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2047,7 +2047,7 @@
       "name": "Cigna",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 243.79,
+      "price_eur": 243.64,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2064,7 +2064,7 @@
       "name": "Cincinnati Financial",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 165.69,
+      "price_eur": 165.58,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -2081,7 +2081,7 @@
       "name": "Cintas",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 208.65,
+      "price_eur": 208.52,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -2098,7 +2098,7 @@
       "name": "Cisco",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 123.01,
+      "price_eur": 122.93,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -2115,7 +2115,7 @@
       "name": "Citigroup",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 103.5,
+      "price_eur": 103.44,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2132,7 +2132,7 @@
       "name": "Citizens Financial Group",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 51.4,
+      "price_eur": 51.37,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2149,7 +2149,7 @@
       "name": "Clorox",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 97.7,
+      "price_eur": 97.64,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -2166,7 +2166,7 @@
       "name": "CME Group",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 293.54,
+      "price_eur": 293.35,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -2183,7 +2183,7 @@
       "name": "CMS Energy",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 64.64,
+      "price_eur": 64.59,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2200,7 +2200,7 @@
       "name": "Coca-Cola Company (The)",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 86.79,
+      "price_eur": 86.73,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -2217,7 +2217,7 @@
       "name": "Cognizant",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 56.35,
+      "price_eur": 56.31,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -2234,7 +2234,7 @@
       "name": "Coherent Corp.",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 266.16,
+      "price_eur": 265.99,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2251,7 +2251,7 @@
       "name": "Coinbase",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 90.57,
+      "price_eur": 90.52,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2268,7 +2268,7 @@
       "name": "Colgate-Palmolive",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 88.42,
+      "price_eur": 88.37,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -2285,7 +2285,7 @@
       "name": "Comcast",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 24.54,
+      "price_eur": 24.52,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2302,7 +2302,7 @@
       "name": "Comfort Systems USA",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 1138.77,
+      "price_eur": 1138.03,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2319,7 +2319,7 @@
       "name": "ConocoPhillips",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 123.82,
+      "price_eur": 123.74,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -2336,7 +2336,7 @@
       "name": "Consolidated Edison",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 107.34,
+      "price_eur": 107.27,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -2353,7 +2353,7 @@
       "name": "Constellation Brands",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 124.36,
+      "price_eur": 124.28,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2370,7 +2370,7 @@
       "name": "Constellation Energy",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 262.59,
+      "price_eur": 262.43,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2387,7 +2387,7 @@
       "name": "Cooper Companies (The)",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 54.24,
+      "price_eur": 54.21,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2404,7 +2404,7 @@
       "name": "Copart",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 31.27,
+      "price_eur": 31.25,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2421,7 +2421,7 @@
       "name": "Corning Inc.",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 103.58,
+      "price_eur": 103.51,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2438,7 +2438,7 @@
       "name": "Corpay",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 429.0,
+      "price_eur": 428.73,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -2455,7 +2455,7 @@
       "name": "CoStar Group",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 30.99,
+      "price_eur": 30.97,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2472,7 +2472,7 @@
       "name": "Costco",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 963.99,
+      "price_eur": 963.37,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -2489,7 +2489,7 @@
       "name": "CRH plc",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 81.49,
+      "price_eur": 81.44,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2506,7 +2506,7 @@
       "name": "CrowdStrike",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 239.57,
+      "price_eur": 239.42,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -2523,7 +2523,7 @@
       "name": "Crown Castle",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 84.15,
+      "price_eur": 84.09,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -2540,7 +2540,7 @@
       "name": "CSX Corporation",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 44.99,
+      "price_eur": 44.96,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -2557,7 +2557,7 @@
       "name": "Cummins",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 411.68,
+      "price_eur": 411.41,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2574,7 +2574,7 @@
       "name": "CVS Health",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 74.0,
+      "price_eur": 73.95,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2591,7 +2591,7 @@
       "name": "Danaher Corporation",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 223.09,
+      "price_eur": 222.95,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -2608,7 +2608,7 @@
       "name": "Darden Restaurants",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 226.18,
+      "price_eur": 226.03,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -2625,7 +2625,7 @@
       "name": "Datadog",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 190.95,
+      "price_eur": 190.83,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2642,7 +2642,7 @@
       "name": "DaVita",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 151.18,
+      "price_eur": 151.08,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2659,7 +2659,7 @@
       "name": "Deckers Brands",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 70.79,
+      "price_eur": 70.75,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2676,7 +2676,7 @@
       "name": "Deere & Company",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 586.53,
+      "price_eur": 586.16,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -2693,7 +2693,7 @@
       "name": "Dell Technologies",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 332.7,
+      "price_eur": 332.49,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2710,7 +2710,7 @@
       "name": "Delta Air Lines",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 76.9,
+      "price_eur": 76.85,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2727,7 +2727,7 @@
       "name": "Devon Energy",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 39.34,
+      "price_eur": 39.32,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2744,7 +2744,7 @@
       "name": "Dexcom",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 75.1,
+      "price_eur": 75.06,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -2761,7 +2761,7 @@
       "name": "Diamondback Energy",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 160.07,
+      "price_eur": 159.97,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2778,7 +2778,7 @@
       "name": "Digital Realty",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 161.28,
+      "price_eur": 161.18,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2795,7 +2795,7 @@
       "name": "Dollar General",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 130.01,
+      "price_eur": 129.93,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -2812,7 +2812,7 @@
       "name": "Dollar Tree",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 136.1,
+      "price_eur": 136.01,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -2829,7 +2829,7 @@
       "name": "Dominion Energy",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 61.25,
+      "price_eur": 61.21,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2846,7 +2846,7 @@
       "name": "Domino's",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 342.16,
+      "price_eur": 341.94,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -2863,7 +2863,7 @@
       "name": "DoorDash",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 164.22,
+      "price_eur": 164.11,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2880,7 +2880,7 @@
       "name": "Dover Corporation",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 184.61,
+      "price_eur": 184.49,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2897,7 +2897,7 @@
       "name": "Dow Inc.",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 24.42,
+      "price_eur": 24.41,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2914,7 +2914,7 @@
       "name": "D. R. Horton",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 119.95,
+      "price_eur": 119.87,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2931,7 +2931,7 @@
       "name": "DTE Energy",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 124.51,
+      "price_eur": 124.43,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2948,7 +2948,7 @@
       "name": "Duke Energy",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 117.52,
+      "price_eur": 117.45,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -2965,7 +2965,7 @@
       "name": "DuPont",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 140.88,
+      "price_eur": 140.79,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -2982,7 +2982,7 @@
       "name": "Eaton Corporation",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 315.27,
+      "price_eur": 315.07,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -2999,7 +2999,7 @@
       "name": "eBay Inc.",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 92.65,
+      "price_eur": 92.59,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3016,7 +3016,7 @@
       "name": "EchoStar",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 95.52,
+      "price_eur": 95.46,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3033,7 +3033,7 @@
       "name": "Ecolab",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 283.79,
+      "price_eur": 283.61,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -3050,7 +3050,7 @@
       "name": "Edison International",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 59.54,
+      "price_eur": 59.5,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3067,7 +3067,7 @@
       "name": "Edwards Lifesciences",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 99.01,
+      "price_eur": 98.95,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -3084,7 +3084,7 @@
       "name": "Elevance Health",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 354.39,
+      "price_eur": 354.17,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3101,7 +3101,7 @@
       "name": "Emcor",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 645.71,
+      "price_eur": 645.29,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3118,7 +3118,7 @@
       "name": "Emerson Electric",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 152.1,
+      "price_eur": 152.0,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -3135,7 +3135,7 @@
       "name": "Entergy",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 96.95,
+      "price_eur": 96.89,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3152,7 +3152,7 @@
       "name": "EOG Resources",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 134.3,
+      "price_eur": 134.21,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -3169,7 +3169,7 @@
       "name": "EQT Corporation",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 43.36,
+      "price_eur": 43.33,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3186,7 +3186,7 @@
       "name": "Equifax",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 157.73,
+      "price_eur": 157.63,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3203,7 +3203,7 @@
       "name": "Equinix",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 986.87,
+      "price_eur": 986.23,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3220,7 +3220,7 @@
       "name": "Erie Indemnity",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 239.98,
+      "price_eur": 239.82,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -3237,7 +3237,7 @@
       "name": "Essex Property Trust",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 253.94,
+      "price_eur": 253.78,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3254,7 +3254,7 @@
       "name": "Estée Lauder Companies (The)",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 97.59,
+      "price_eur": 97.53,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -3271,7 +3271,7 @@
       "name": "Everest Group",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 365.9,
+      "price_eur": 365.67,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -3288,7 +3288,7 @@
       "name": "Evergy",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 77.13,
+      "price_eur": 77.08,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3305,7 +3305,7 @@
       "name": "Everpure",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 128.31,
+      "price_eur": 128.23,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -3322,7 +3322,7 @@
       "name": "Eversource Energy",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 64.4,
+      "price_eur": 64.36,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3339,7 +3339,7 @@
       "name": "Exelon",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 40.58,
+      "price_eur": 40.55,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3356,7 +3356,7 @@
       "name": "Expand Energy",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 76.54,
+      "price_eur": 76.49,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3373,7 +3373,7 @@
       "name": "Expedia Group",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 221.48,
+      "price_eur": 221.34,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3390,7 +3390,7 @@
       "name": "Expeditors International",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 186.4,
+      "price_eur": 186.28,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -3407,7 +3407,7 @@
       "name": "Extra Space Storage",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 145.17,
+      "price_eur": 145.08,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -3424,7 +3424,7 @@
       "name": "ExxonMobil",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 145.83,
+      "price_eur": 145.74,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3441,7 +3441,7 @@
       "name": "F5, Inc.",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 424.24,
+      "price_eur": 423.97,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -3458,7 +3458,7 @@
       "name": "FactSet",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 283.24,
+      "price_eur": 283.06,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -3475,7 +3475,7 @@
       "name": "Fair Isaac",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 574.37,
+      "price_eur": 574.0,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3492,7 +3492,7 @@
       "name": "Fastenal",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 48.13,
+      "price_eur": 48.1,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -3509,7 +3509,7 @@
       "name": "Federal Realty Investment Trust",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 101.12,
+      "price_eur": 101.05,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3526,7 +3526,7 @@
       "name": "FedEx",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 283.49,
+      "price_eur": 283.31,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3543,7 +3543,7 @@
       "name": "Ferguson Enterprises",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 223.43,
+      "price_eur": 223.29,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -3560,7 +3560,7 @@
       "name": "Fidelity National Information Services",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 22.96,
+      "price_eur": 22.95,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3577,7 +3577,7 @@
       "name": "Fifth Third Bancorp",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 43.67,
+      "price_eur": 43.65,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3594,7 +3594,7 @@
       "name": "First Solar",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 143.26,
+      "price_eur": 143.16,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3611,7 +3611,7 @@
       "name": "FirstEnergy",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 42.0,
+      "price_eur": 41.97,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3628,7 +3628,7 @@
       "name": "Fiserv",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 45.57,
+      "price_eur": 45.54,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3645,7 +3645,7 @@
       "name": "Flex Ltd.",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 81.86,
+      "price_eur": 81.8,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3679,7 +3679,7 @@
       "name": "Fortinet",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 182.52,
+      "price_eur": 182.41,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -3696,7 +3696,7 @@
       "name": "Fortive",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 60.22,
+      "price_eur": 60.18,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -3713,7 +3713,7 @@
       "name": "Fox Corporation (Class A)",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 67.12,
+      "price_eur": 67.08,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -3730,7 +3730,7 @@
       "name": "Fox Corporation (Class B)",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 59.99,
+      "price_eur": 59.95,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -3747,7 +3747,7 @@
       "name": "Franklin Resources",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 28.92,
+      "price_eur": 28.9,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3764,7 +3764,7 @@
       "name": "Freeport-McMoRan",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 48.2,
+      "price_eur": 48.17,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3781,7 +3781,7 @@
       "name": "Garmin",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 260.16,
+      "price_eur": 260.0,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -3798,7 +3798,7 @@
       "name": "Gartner",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 159.55,
+      "price_eur": 159.45,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -3815,7 +3815,7 @@
       "name": "GE Aerospace",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 326.66,
+      "price_eur": 326.45,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3832,7 +3832,7 @@
       "name": "GE HealthCare",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 72.79,
+      "price_eur": 72.75,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -3849,7 +3849,7 @@
       "name": "GE Vernova",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 769.06,
+      "price_eur": 768.56,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3866,7 +3866,7 @@
       "name": "Gen Digital",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 30.18,
+      "price_eur": 30.16,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -3883,7 +3883,7 @@
       "name": "Generac",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 213.67,
+      "price_eur": 213.54,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3900,7 +3900,7 @@
       "name": "General Dynamics",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 350.66,
+      "price_eur": 350.44,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -3917,7 +3917,7 @@
       "name": "General Mills",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 28.13,
+      "price_eur": 28.11,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -3934,7 +3934,7 @@
       "name": "General Motors",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 85.52,
+      "price_eur": 85.47,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -3951,7 +3951,7 @@
       "name": "Genuine Parts Company",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 109.26,
+      "price_eur": 109.19,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -3968,7 +3968,7 @@
       "name": "Gilead Sciences",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 145.6,
+      "price_eur": 145.51,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -3985,7 +3985,7 @@
       "name": "Global Payments",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 82.17,
+      "price_eur": 82.12,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4002,7 +4002,7 @@
       "name": "Globe Life",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 131.3,
+      "price_eur": 131.22,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4019,7 +4019,7 @@
       "name": "GoDaddy",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 94.73,
+      "price_eur": 94.67,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -4036,7 +4036,7 @@
       "name": "Goldman Sachs",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 767.68,
+      "price_eur": 767.19,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4053,7 +4053,7 @@
       "name": "Halliburton",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 28.12,
+      "price_eur": 28.1,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4070,7 +4070,7 @@
       "name": "Hartford (The)",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 117.48,
+      "price_eur": 117.4,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4087,7 +4087,7 @@
       "name": "Hasbro",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 98.28,
+      "price_eur": 98.22,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4104,7 +4104,7 @@
       "name": "HCA Healthcare",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 460.62,
+      "price_eur": 460.32,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -4121,7 +4121,7 @@
       "name": "Healthpeak Properties",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 19.03,
+      "price_eur": 19.01,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -4138,7 +4138,7 @@
       "name": "Henry Schein",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 80.54,
+      "price_eur": 80.49,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4155,7 +4155,7 @@
       "name": "Hershey Company (The)",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 157.08,
+      "price_eur": 156.98,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4172,7 +4172,7 @@
       "name": "Hewlett Packard Enterprise",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 45.33,
+      "price_eur": 45.3,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4189,7 +4189,7 @@
       "name": "Hilton Worldwide",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 329.05,
+      "price_eur": 328.83,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4206,7 +4206,7 @@
       "name": "Home Depot (The)",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 306.4,
+      "price_eur": 306.2,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4223,7 +4223,7 @@
       "name": "Honeywell Technologies",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 214.77,
+      "price_eur": 214.63,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4240,7 +4240,7 @@
       "name": "Hormel Foods",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 17.22,
+      "price_eur": 17.21,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4257,7 +4257,7 @@
       "name": "Host Hotels & Resorts",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 22.31,
+      "price_eur": 22.29,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4274,7 +4274,7 @@
       "name": "Howmet Aerospace",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 230.59,
+      "price_eur": 230.44,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4291,7 +4291,7 @@
       "name": "HP Inc.",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 29.08,
+      "price_eur": 29.06,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -4308,7 +4308,7 @@
       "name": "Hubbell Incorporated",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 411.68,
+      "price_eur": 411.41,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4325,7 +4325,7 @@
       "name": "Humana",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 411.49,
+      "price_eur": 411.23,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -4342,7 +4342,7 @@
       "name": "Huntington Bancshares",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 12.48,
+      "price_eur": 12.47,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4359,7 +4359,7 @@
       "name": "Huntington Ingalls Industries",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 297.44,
+      "price_eur": 297.25,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4376,7 +4376,7 @@
       "name": "IBM",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 263.26,
+      "price_eur": 263.09,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -4393,7 +4393,7 @@
       "name": "IDEX Corporation",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 217.15,
+      "price_eur": 217.01,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4410,7 +4410,7 @@
       "name": "Idexx Laboratories",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 672.81,
+      "price_eur": 672.38,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -4427,7 +4427,7 @@
       "name": "Illinois Tool Works",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 256.98,
+      "price_eur": 256.82,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4444,7 +4444,7 @@
       "name": "Illumina, Inc.",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 222.46,
+      "price_eur": 222.31,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -4461,7 +4461,7 @@
       "name": "Incyte",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 108.75,
+      "price_eur": 108.68,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4478,7 +4478,7 @@
       "name": "Ingersoll Rand",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 79.55,
+      "price_eur": 79.5,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -4495,7 +4495,7 @@
       "name": "Insulet Corporation",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 133.17,
+      "price_eur": 133.09,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4512,7 +4512,7 @@
       "name": "Intel",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 55.38,
+      "price_eur": 55.34,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4529,7 +4529,7 @@
       "name": "Interactive Brokers",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 77.67,
+      "price_eur": 77.62,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4546,7 +4546,7 @@
       "name": "Intercontinental Exchange",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 166.03,
+      "price_eur": 165.93,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -4563,7 +4563,7 @@
       "name": "International Flavors & Fragrances",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 73.97,
+      "price_eur": 73.92,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4580,7 +4580,7 @@
       "name": "International Paper",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 26.96,
+      "price_eur": 26.94,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4597,7 +4597,7 @@
       "name": "Intuit",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 258.61,
+      "price_eur": 258.44,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4614,7 +4614,7 @@
       "name": "Intuitive Surgical",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 402.13,
+      "price_eur": 401.87,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4631,7 +4631,7 @@
       "name": "Invesco",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 26.1,
+      "price_eur": 26.08,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4648,7 +4648,7 @@
       "name": "Invitation Homes",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 25.37,
+      "price_eur": 25.35,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4665,7 +4665,7 @@
       "name": "IQVIA",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 254.43,
+      "price_eur": 254.27,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -4682,7 +4682,7 @@
       "name": "Iron Mountain",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 104.92,
+      "price_eur": 104.86,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4699,7 +4699,7 @@
       "name": "J.B. Hunt",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 206.52,
+      "price_eur": 206.39,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4716,7 +4716,7 @@
       "name": "Jabil",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 291.34,
+      "price_eur": 291.15,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4733,7 +4733,7 @@
       "name": "Jack Henry & Associates",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 141.58,
+      "price_eur": 141.49,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4750,7 +4750,7 @@
       "name": "Jacobs Solutions",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 136.18,
+      "price_eur": 136.1,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4767,7 +4767,7 @@
       "name": "Johnson & Johnson",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 237.99,
+      "price_eur": 237.84,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4784,7 +4784,7 @@
       "name": "Johnson Controls",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 132.42,
+      "price_eur": 132.34,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4801,7 +4801,7 @@
       "name": "JPMorgan Chase",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 286.17,
+      "price_eur": 285.98,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4818,7 +4818,7 @@
       "name": "Keurig Dr Pepper",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 30.51,
+      "price_eur": 30.49,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4835,7 +4835,7 @@
       "name": "KeyCorp",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 16.82,
+      "price_eur": 16.81,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4852,7 +4852,7 @@
       "name": "Keysight Technologies",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 307.87,
+      "price_eur": 307.67,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4869,7 +4869,7 @@
       "name": "Kimberly-Clark",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 95.96,
+      "price_eur": 95.9,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -4886,7 +4886,7 @@
       "name": "Kimco Realty",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 22.88,
+      "price_eur": 22.87,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4903,7 +4903,7 @@
       "name": "Kinder Morgan",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 30.96,
+      "price_eur": 30.94,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4920,7 +4920,7 @@
       "name": "KKR & Co.",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 87.72,
+      "price_eur": 87.67,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4937,7 +4937,7 @@
       "name": "KLA Corporation",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 137.54,
+      "price_eur": 137.45,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -4954,7 +4954,7 @@
       "name": "Kraft Heinz",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 22.02,
+      "price_eur": 22.01,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4971,7 +4971,7 @@
       "name": "Kroger",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 63.04,
+      "price_eur": 63.0,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -4988,7 +4988,7 @@
       "name": "L3Harris",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 254.72,
+      "price_eur": 254.56,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5005,7 +5005,7 @@
       "name": "Labcorp",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 355.91,
+      "price_eur": 355.68,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -5022,7 +5022,7 @@
       "name": "Lam Research",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 178.78,
+      "price_eur": 178.67,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5039,7 +5039,7 @@
       "name": "Las Vegas Sands",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 33.28,
+      "price_eur": 33.26,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5056,7 +5056,7 @@
       "name": "Leidos",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 130.31,
+      "price_eur": 130.23,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -5073,7 +5073,7 @@
       "name": "Lennar",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 58.82,
+      "price_eur": 58.78,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5090,7 +5090,7 @@
       "name": "Lennox International",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 325.52,
+      "price_eur": 325.31,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5107,7 +5107,7 @@
       "name": "Lilly (Eli)",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 1229.56,
+      "price_eur": 1228.77,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -5124,7 +5124,7 @@
       "name": "Linde plc",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 468.17,
+      "price_eur": 467.87,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5141,7 +5141,7 @@
       "name": "Live Nation Entertainment",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 178.52,
+      "price_eur": 178.41,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -5158,7 +5158,7 @@
       "name": "Lockheed Martin",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 570.42,
+      "price_eur": 570.05,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -5175,7 +5175,7 @@
       "name": "Loews Corporation",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 97.21,
+      "price_eur": 97.14,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5192,7 +5192,7 @@
       "name": "Lowe's",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 201.75,
+      "price_eur": 201.62,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -5209,7 +5209,7 @@
       "name": "Lululemon Athletica",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 84.13,
+      "price_eur": 84.08,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5226,7 +5226,7 @@
       "name": "Lumentum",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 644.28,
+      "price_eur": 643.87,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5243,7 +5243,7 @@
       "name": "LyondellBasell",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 44.24,
+      "price_eur": 44.22,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5260,7 +5260,7 @@
       "name": "M&T Bank",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 175.9,
+      "price_eur": 175.79,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5277,7 +5277,7 @@
       "name": "Marathon Petroleum",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 339.08,
+      "price_eur": 338.87,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -5294,7 +5294,7 @@
       "name": "Marriott International",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 375.21,
+      "price_eur": 374.97,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -5311,7 +5311,7 @@
       "name": "Marsh McLennan",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 194.14,
+      "price_eur": 194.02,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -5328,7 +5328,7 @@
       "name": "Martin Marietta Materials",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 511.86,
+      "price_eur": 511.53,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5345,7 +5345,7 @@
       "name": "Marvell Technology",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 163.6,
+      "price_eur": 163.5,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5362,7 +5362,7 @@
       "name": "Masco",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 72.25,
+      "price_eur": 72.2,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -5379,7 +5379,7 @@
       "name": "Mastercard",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 616.42,
+      "price_eur": 616.02,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -5396,7 +5396,7 @@
       "name": "McCormick & Company",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 42.62,
+      "price_eur": 42.59,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5413,7 +5413,7 @@
       "name": "McDonald's",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 263.35,
+      "price_eur": 263.18,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5430,7 +5430,7 @@
       "name": "McKesson",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 990.63,
+      "price_eur": 989.99,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -5447,7 +5447,7 @@
       "name": "Medtronic",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 86.71,
+      "price_eur": 86.66,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -5464,7 +5464,7 @@
       "name": "Merck & Co.",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 127.29,
+      "price_eur": 127.21,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -5481,7 +5481,7 @@
       "name": "Meta Platforms",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 675.82,
+      "price_eur": 675.38,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -5498,7 +5498,7 @@
       "name": "MetLife",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 84.63,
+      "price_eur": 84.58,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -5515,7 +5515,7 @@
       "name": "Mettler Toledo",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 1574.4,
+      "price_eur": 1573.39,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -5532,7 +5532,7 @@
       "name": "MGM Resorts",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 30.99,
+      "price_eur": 30.97,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5549,7 +5549,7 @@
       "name": "Microchip Technology",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 60.74,
+      "price_eur": 60.7,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5566,7 +5566,7 @@
       "name": "Micron Technology",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 748.32,
+      "price_eur": 747.84,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5583,7 +5583,7 @@
       "name": "Microsoft",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 429.12,
+      "price_eur": 428.85,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -5600,7 +5600,7 @@
       "name": "Mid-America Apartment Communities",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 110.7,
+      "price_eur": 110.62,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5617,7 +5617,7 @@
       "name": "Moderna",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 229.79,
+      "price_eur": 229.64,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -5634,7 +5634,7 @@
       "name": "Mondelez International",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 58.66,
+      "price_eur": 58.62,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -5651,7 +5651,7 @@
       "name": "Monolithic Power Systems",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 1433.54,
+      "price_eur": 1432.62,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5668,7 +5668,7 @@
       "name": "Monster Beverage",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 40.76,
+      "price_eur": 40.73,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5685,7 +5685,7 @@
       "name": "Moody's Corporation",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 448.19,
+      "price_eur": 447.9,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -5702,7 +5702,7 @@
       "name": "Morgan Stanley",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 157.52,
+      "price_eur": 157.42,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5719,7 +5719,7 @@
       "name": "Mosaic Company (The)",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 20.56,
+      "price_eur": 20.55,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5736,7 +5736,7 @@
       "name": "Motorola Solutions",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 524.0,
+      "price_eur": 523.67,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -5753,7 +5753,7 @@
       "name": "MSCI",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 595.85,
+      "price_eur": 595.47,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -5770,7 +5770,7 @@
       "name": "Nasdaq, Inc.",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 105.02,
+      "price_eur": 104.95,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -5787,7 +5787,7 @@
       "name": "NetApp",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 185.58,
+      "price_eur": 185.46,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -5804,7 +5804,7 @@
       "name": "Netflix",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 59.0,
+      "price_eur": 58.96,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5821,7 +5821,7 @@
       "name": "Newmont",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 99.8,
+      "price_eur": 99.73,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5838,7 +5838,7 @@
       "name": "News Corp (Class A)",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 24.71,
+      "price_eur": 24.7,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5855,7 +5855,7 @@
       "name": "News Corp (Class B)",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 27.95,
+      "price_eur": 27.93,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5872,7 +5872,7 @@
       "name": "NextEra Energy",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 76.92,
+      "price_eur": 76.87,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5889,7 +5889,7 @@
       "name": "Nike, Inc.",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 30.3,
+      "price_eur": 30.28,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5906,7 +5906,7 @@
       "name": "NiSource",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 40.14,
+      "price_eur": 40.11,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5923,7 +5923,7 @@
       "name": "Nordson Corporation",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 306.92,
+      "price_eur": 306.73,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -5940,7 +5940,7 @@
       "name": "Norfolk Southern",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 300.61,
+      "price_eur": 300.42,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -5957,7 +5957,7 @@
       "name": "Northern Trust",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 144.01,
+      "price_eur": 143.92,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5974,7 +5974,7 @@
       "name": "Northrop Grumman",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 530.21,
+      "price_eur": 529.87,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -5991,7 +5991,7 @@
       "name": "Norwegian Cruise Line Holdings",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 18.0,
+      "price_eur": 17.99,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6008,7 +6008,7 @@
       "name": "NRG Energy",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 102.03,
+      "price_eur": 101.97,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6025,7 +6025,7 @@
       "name": "Nucor",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 248.54,
+      "price_eur": 248.38,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -6042,7 +6042,7 @@
       "name": "Nvidia",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 132.3,
+      "price_eur": 132.22,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6059,7 +6059,7 @@
       "name": "NVR, Inc.",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 4522.4,
+      "price_eur": 4519.5,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6076,7 +6076,7 @@
       "name": "NXP Semiconductors",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 254.76,
+      "price_eur": 254.59,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6093,7 +6093,7 @@
       "name": "O'Reilly Automotive",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 81.04,
+      "price_eur": 80.99,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6110,7 +6110,7 @@
       "name": "Occidental Petroleum",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 47.69,
+      "price_eur": 47.66,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6127,7 +6127,7 @@
       "name": "Okta, Inc.",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 209.74,
+      "price_eur": 209.61,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -6144,7 +6144,7 @@
       "name": "Old Dominion",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 158.51,
+      "price_eur": 158.41,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6161,7 +6161,7 @@
       "name": "Omnicom Group",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 81.85,
+      "price_eur": 81.8,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -6178,7 +6178,7 @@
       "name": "ON Semiconductor",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 66.48,
+      "price_eur": 66.44,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6195,7 +6195,7 @@
       "name": "Oneok",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 85.29,
+      "price_eur": 85.24,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -6212,7 +6212,7 @@
       "name": "Oracle Corporation",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 113.16,
+      "price_eur": 113.09,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6229,7 +6229,7 @@
       "name": "Otis Worldwide",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 65.21,
+      "price_eur": 65.16,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6246,7 +6246,7 @@
       "name": "Paccar",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 96.82,
+      "price_eur": 96.76,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6263,7 +6263,7 @@
       "name": "Packaging Corporation of America",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 213.0,
+      "price_eur": 212.86,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6280,7 +6280,7 @@
       "name": "Palantir Technologies",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 193.67,
+      "price_eur": 193.54,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -6297,7 +6297,7 @@
       "name": "Palo Alto Networks",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 461.4,
+      "price_eur": 461.1,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -6314,7 +6314,7 @@
       "name": "Parker Hannifin",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 884.91,
+      "price_eur": 884.34,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6331,7 +6331,7 @@
       "name": "Paychex",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 100.52,
+      "price_eur": 100.45,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -6348,7 +6348,7 @@
       "name": "PayPal",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 51.84,
+      "price_eur": 51.81,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -6365,7 +6365,7 @@
       "name": "Pentair",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 61.39,
+      "price_eur": 61.35,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6382,7 +6382,7 @@
       "name": "PepsiCo",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 127.99,
+      "price_eur": 127.91,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6399,7 +6399,7 @@
       "name": "Pfizer",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 24.42,
+      "price_eur": 24.41,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6416,7 +6416,7 @@
       "name": "PG&E Corporation",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 13.74,
+      "price_eur": 13.73,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6433,7 +6433,7 @@
       "name": "Philip Morris International",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 169.01,
+      "price_eur": 168.9,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6450,7 +6450,7 @@
       "name": "Phillips 66",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 232.54,
+      "price_eur": 232.39,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -6467,7 +6467,7 @@
       "name": "Pinnacle West Capital",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 92.46,
+      "price_eur": 92.4,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6484,7 +6484,7 @@
       "name": "PNC Financial Services",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 187.24,
+      "price_eur": 187.12,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6501,7 +6501,7 @@
       "name": "PPG Industries",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 107.83,
+      "price_eur": 107.76,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6518,7 +6518,7 @@
       "name": "PPL Corporation",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 30.71,
+      "price_eur": 30.69,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6535,7 +6535,7 @@
       "name": "Principal Financial Group",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 90.34,
+      "price_eur": 90.28,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6552,7 +6552,7 @@
       "name": "Procter & Gamble",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 161.88,
+      "price_eur": 161.78,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -6569,7 +6569,7 @@
       "name": "Progressive Corporation",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 210.02,
+      "price_eur": 209.88,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -6586,7 +6586,7 @@
       "name": "Prologis",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 120.44,
+      "price_eur": 120.36,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6603,7 +6603,7 @@
       "name": "Prudential Financial",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 101.92,
+      "price_eur": 101.86,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -6620,7 +6620,7 @@
       "name": "PTC Inc.",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 183.87,
+      "price_eur": 183.75,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -6637,7 +6637,7 @@
       "name": "Public Service Enterprise Group",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 69.0,
+      "price_eur": 68.96,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6654,7 +6654,7 @@
       "name": "Public Storage",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 299.88,
+      "price_eur": 299.69,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -6671,7 +6671,7 @@
       "name": "PulteGroup",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 104.76,
+      "price_eur": 104.7,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6688,7 +6688,7 @@
       "name": "Qnity Electronics",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 107.1,
+      "price_eur": 107.03,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6705,7 +6705,7 @@
       "name": "Qualcomm",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 154.48,
+      "price_eur": 154.38,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6722,7 +6722,7 @@
       "name": "Quanta Services",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 619.83,
+      "price_eur": 619.44,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6739,7 +6739,7 @@
       "name": "Quest Diagnostics",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 251.01,
+      "price_eur": 250.84,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -6756,7 +6756,7 @@
       "name": "Ralph Lauren Corporation",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 355.82,
+      "price_eur": 355.59,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6773,7 +6773,7 @@
       "name": "Raymond James Financial",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 142.94,
+      "price_eur": 142.85,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6790,7 +6790,7 @@
       "name": "Reddit",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 106.11,
+      "price_eur": 106.04,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6807,7 +6807,7 @@
       "name": "Realty Income",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 54.47,
+      "price_eur": 54.43,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6824,7 +6824,7 @@
       "name": "Regency Centers",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 67.87,
+      "price_eur": 67.83,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6841,7 +6841,7 @@
       "name": "Regeneron Pharmaceuticals",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 963.33,
+      "price_eur": 962.71,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -6858,7 +6858,7 @@
       "name": "Regions Financial Corporation",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 22.53,
+      "price_eur": 22.52,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6875,7 +6875,7 @@
       "name": "Republic Services",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 226.94,
+      "price_eur": 226.79,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -6892,7 +6892,7 @@
       "name": "ResMed",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 225.67,
+      "price_eur": 225.52,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -6909,7 +6909,7 @@
       "name": "Revvity",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 148.16,
+      "price_eur": 148.06,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -6926,7 +6926,7 @@
       "name": "Robinhood Markets",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 70.2,
+      "price_eur": 70.16,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6943,7 +6943,7 @@
       "name": "Rocket Companies",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 14.77,
+      "price_eur": 14.76,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6960,7 +6960,7 @@
       "name": "Rockwell Automation",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 372.31,
+      "price_eur": 372.07,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6977,7 +6977,7 @@
       "name": "Rollins, Inc.",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 35.36,
+      "price_eur": 35.34,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -6994,7 +6994,7 @@
       "name": "Roper Technologies",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 421.57,
+      "price_eur": 421.3,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -7011,7 +7011,7 @@
       "name": "Ross Stores",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 183.62,
+      "price_eur": 183.5,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7028,7 +7028,7 @@
       "name": "Royal Caribbean Group",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 297.56,
+      "price_eur": 297.37,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -7045,7 +7045,7 @@
       "name": "RTX Corporation",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 192.14,
+      "price_eur": 192.02,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -7062,7 +7062,7 @@
       "name": "S&P Global",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 435.36,
+      "price_eur": 435.08,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -7079,7 +7079,7 @@
       "name": "Salesforce",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 145.31,
+      "price_eur": 145.22,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7096,7 +7096,7 @@
       "name": "Sandisk",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 85.92,
+      "price_eur": 85.86,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7113,7 +7113,7 @@
       "name": "SBA Communications",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 176.28,
+      "price_eur": 176.16,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7130,7 +7130,7 @@
       "name": "Schlumberger",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 42.8,
+      "price_eur": 42.78,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7147,7 +7147,7 @@
       "name": "Seagate Technology",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 572.17,
+      "price_eur": 571.8,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7164,7 +7164,7 @@
       "name": "Sempra",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 73.01,
+      "price_eur": 72.96,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7181,7 +7181,7 @@
       "name": "ServiceNow",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 73.51,
+      "price_eur": 73.47,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7198,7 +7198,7 @@
       "name": "SharkNinja",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 236.99,
+      "price_eur": 236.84,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -7215,7 +7215,7 @@
       "name": "Sherwin-Williams",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 317.74,
+      "price_eur": 317.53,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -7232,7 +7232,7 @@
       "name": "Simon Property Group",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 205.35,
+      "price_eur": 205.22,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -7266,7 +7266,7 @@
       "name": "Skyworks Solutions",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 74.18,
+      "price_eur": 74.13,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -7283,7 +7283,7 @@
       "name": "J.M. Smucker Company (The)",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 116.44,
+      "price_eur": 116.36,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -7300,7 +7300,7 @@
       "name": "Smurfit Westrock",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 35.66,
+      "price_eur": 35.63,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7317,7 +7317,7 @@
       "name": "Snap-on",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 321.81,
+      "price_eur": 321.6,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7334,7 +7334,7 @@
       "name": "Solventum",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 82.11,
+      "price_eur": 82.06,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -7351,7 +7351,7 @@
       "name": "Southern Company",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 86.19,
+      "price_eur": 86.13,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7368,7 +7368,7 @@
       "name": "Southwest Airlines",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 39.47,
+      "price_eur": 39.45,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7385,7 +7385,7 @@
       "name": "Stanley Black & Decker",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 93.32,
+      "price_eur": 93.27,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -7402,7 +7402,7 @@
       "name": "Starbucks",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 96.76,
+      "price_eur": 96.7,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -7419,7 +7419,7 @@
       "name": "State Street Corporation",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 145.76,
+      "price_eur": 145.67,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7436,7 +7436,7 @@
       "name": "Steel Dynamics",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 201.58,
+      "price_eur": 201.45,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7453,7 +7453,7 @@
       "name": "Steris",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 232.64,
+      "price_eur": 232.49,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -7470,7 +7470,7 @@
       "name": "Stryker Corporation",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 272.63,
+      "price_eur": 272.46,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7487,7 +7487,7 @@
       "name": "Supermicro",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 24.74,
+      "price_eur": 24.73,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7504,7 +7504,7 @@
       "name": "Synchrony Financial",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 58.62,
+      "price_eur": 58.58,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7521,7 +7521,7 @@
       "name": "Synopsys",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 442.04,
+      "price_eur": 441.76,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -7538,7 +7538,7 @@
       "name": "Sysco",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 72.09,
+      "price_eur": 72.05,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7555,7 +7555,7 @@
       "name": "T-Mobile US",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 157.66,
+      "price_eur": 157.56,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7572,7 +7572,7 @@
       "name": "T. Rowe Price",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 87.95,
+      "price_eur": 87.89,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7589,7 +7589,7 @@
       "name": "Take-Two Interactive",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 196.41,
+      "price_eur": 196.28,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7606,7 +7606,7 @@
       "name": "Tapestry, Inc.",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 115.19,
+      "price_eur": 115.11,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7623,7 +7623,7 @@
       "name": "Targa Resources",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 288.58,
+      "price_eur": 288.4,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -7640,7 +7640,7 @@
       "name": "Target Corporation",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 148.91,
+      "price_eur": 148.81,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -7657,7 +7657,7 @@
       "name": "TE Connectivity",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 203.86,
+      "price_eur": 203.73,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -7674,7 +7674,7 @@
       "name": "Teledyne Technologies",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 632.18,
+      "price_eur": 631.78,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -7691,7 +7691,7 @@
       "name": "Teradyne",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 228.53,
+      "price_eur": 228.38,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7708,7 +7708,7 @@
       "name": "Tesla, Inc.",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 366.25,
+      "price_eur": 366.01,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -7725,7 +7725,7 @@
       "name": "Texas Instruments",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 279.71,
+      "price_eur": 279.53,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7742,7 +7742,7 @@
       "name": "Texas Pacific Land Corporation",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 258.29,
+      "price_eur": 258.13,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7759,7 +7759,7 @@
       "name": "Textron",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 75.08,
+      "price_eur": 75.04,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7776,7 +7776,7 @@
       "name": "Thermo Fisher Scientific",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 674.96,
+      "price_eur": 674.52,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -7793,7 +7793,7 @@
       "name": "TJX Companies",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 127.52,
+      "price_eur": 127.44,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7810,7 +7810,7 @@
       "name": "TKO Group Holdings",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 206.16,
+      "price_eur": 206.03,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -7827,7 +7827,7 @@
       "name": "Tractor Supply",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 32.42,
+      "price_eur": 32.4,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -7844,7 +7844,7 @@
       "name": "Trane Technologies",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 370.2,
+      "price_eur": 369.97,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7861,7 +7861,7 @@
       "name": "TransDigm Group",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 1196.41,
+      "price_eur": 1195.65,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7878,7 +7878,7 @@
       "name": "Travelers Companies (The)",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 354.59,
+      "price_eur": 354.36,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -7895,7 +7895,7 @@
       "name": "Trimble Inc.",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 52.65,
+      "price_eur": 52.62,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7912,7 +7912,7 @@
       "name": "Truist Financial",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 39.17,
+      "price_eur": 39.14,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7929,7 +7929,7 @@
       "name": "Twilio",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 166.81,
+      "price_eur": 166.7,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7946,7 +7946,7 @@
       "name": "Tyler Technologies",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 378.15,
+      "price_eur": 377.91,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -7963,7 +7963,7 @@
       "name": "Tyson Foods",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 58.2,
+      "price_eur": 58.16,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -7980,7 +7980,7 @@
       "name": "U.S. Bancorp",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 49.22,
+      "price_eur": 49.19,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -7997,7 +7997,7 @@
       "name": "Uber",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 56.52,
+      "price_eur": 56.48,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -8014,7 +8014,7 @@
       "name": "UDR, Inc.",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 34.79,
+      "price_eur": 34.77,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -8031,7 +8031,7 @@
       "name": "Ulta Beauty",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 571.93,
+      "price_eur": 571.56,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -8048,7 +8048,7 @@
       "name": "Union Pacific Corporation",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 264.39,
+      "price_eur": 264.22,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -8065,7 +8065,7 @@
       "name": "United Airlines Holdings",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 99.63,
+      "price_eur": 99.57,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -8082,7 +8082,7 @@
       "name": "United Parcel Service",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 105.08,
+      "price_eur": 105.02,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -8099,7 +8099,7 @@
       "name": "United Rentals",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 1035.71,
+      "price_eur": 1035.05,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -8116,7 +8116,7 @@
       "name": "UnitedHealth Group",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 326.2,
+      "price_eur": 325.99,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -8133,7 +8133,7 @@
       "name": "Universal Health Services",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 177.83,
+      "price_eur": 177.71,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -8150,7 +8150,7 @@
       "name": "Valero Energy",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 337.66,
+      "price_eur": 337.44,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -8167,7 +8167,7 @@
       "name": "Veeva Systems",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 251.55,
+      "price_eur": 251.39,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -8184,7 +8184,7 @@
       "name": "Ventas",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 84.48,
+      "price_eur": 84.42,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -8201,7 +8201,7 @@
       "name": "Veralto",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 108.21,
+      "price_eur": 108.14,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -8218,7 +8218,7 @@
       "name": "Verisign",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 311.2,
+      "price_eur": 311.0,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -8235,7 +8235,7 @@
       "name": "Verisk Analytics",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 193.34,
+      "price_eur": 193.21,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -8252,7 +8252,7 @@
       "name": "Verizon",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 46.94,
+      "price_eur": 46.91,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -8269,7 +8269,7 @@
       "name": "Vertex Pharmaceuticals",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 490.28,
+      "price_eur": 489.97,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -8286,7 +8286,7 @@
       "name": "Vertiv",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 182.48,
+      "price_eur": 182.36,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -8303,7 +8303,7 @@
       "name": "Viatris",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 18.32,
+      "price_eur": 18.31,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -8320,7 +8320,7 @@
       "name": "Vici Properties",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 22.0,
+      "price_eur": 21.99,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -8337,7 +8337,7 @@
       "name": "Visa Inc.",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 404.75,
+      "price_eur": 404.49,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -8354,7 +8354,7 @@
       "name": "Vistra Corp.",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 139.28,
+      "price_eur": 139.19,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -8371,7 +8371,7 @@
       "name": "Vivmark Residential",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 61.91,
+      "price_eur": 61.87,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -8388,7 +8388,7 @@
       "name": "Vulcan Materials Company",
       "sector": "Materials",
       "asset_class": "aktie",
-      "price_eur": 261.07,
+      "price_eur": 260.9,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -8405,7 +8405,7 @@
       "name": "W. R. Berkley Corporation",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 67.99,
+      "price_eur": 67.95,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -8422,7 +8422,7 @@
       "name": "W. W. Grainger",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 1329.49,
+      "price_eur": 1328.64,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -8439,7 +8439,7 @@
       "name": "Wabtec",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 265.79,
+      "price_eur": 265.62,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -8456,7 +8456,7 @@
       "name": "Walmart",
       "sector": "Consumer Staples",
       "asset_class": "aktie",
-      "price_eur": 113.8,
+      "price_eur": 113.73,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -8473,7 +8473,7 @@
       "name": "Walt Disney Company (The)",
       "sector": "Communication Services",
       "asset_class": "aktie",
-      "price_eur": 122.28,
+      "price_eur": 122.21,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -8490,7 +8490,7 @@
       "name": "Waste Management",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 220.21,
+      "price_eur": 220.07,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -8507,7 +8507,7 @@
       "name": "Waters Corporation",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 455.54,
+      "price_eur": 455.25,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -8524,7 +8524,7 @@
       "name": "WEC Energy Group",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 107.52,
+      "price_eur": 107.46,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -8541,7 +8541,7 @@
       "name": "Wells Fargo",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 73.2,
+      "price_eur": 73.15,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -8558,7 +8558,7 @@
       "name": "Welltower",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 239.05,
+      "price_eur": 238.9,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -8575,7 +8575,7 @@
       "name": "West Pharmaceutical Services",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 353.42,
+      "price_eur": 353.2,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -8592,7 +8592,7 @@
       "name": "Western Digital",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 342.78,
+      "price_eur": 342.56,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -8609,7 +8609,7 @@
       "name": "Weyerhaeuser",
       "sector": "Real Estate",
       "asset_class": "aktie",
-      "price_eur": 17.51,
+      "price_eur": 17.5,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -8626,7 +8626,7 @@
       "name": "Williams-Sonoma, Inc.",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 169.9,
+      "price_eur": 169.79,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -8643,7 +8643,7 @@
       "name": "Williams Companies",
       "sector": "Energy",
       "asset_class": "aktie",
-      "price_eur": 68.92,
+      "price_eur": 68.88,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -8660,7 +8660,7 @@
       "name": "Willis Towers Watson",
       "sector": "Financials",
       "asset_class": "aktie",
-      "price_eur": 326.02,
+      "price_eur": 325.82,
       "cluster": "A",
       "cluster_reason": "Starker Trend: Kurs ueber SMA50/SMA200, Momentum unter den staerksten 20% des Universums, staerker als der S&P 500."
     },
@@ -8677,7 +8677,7 @@
       "name": "Workday, Inc.",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 154.74,
+      "price_eur": 154.64,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -8694,7 +8694,7 @@
       "name": "Wynn Resorts",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 76.09,
+      "price_eur": 76.04,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -8711,7 +8711,7 @@
       "name": "Xcel Energy",
       "sector": "Utilities",
       "asset_class": "aktie",
-      "price_eur": 73.17,
+      "price_eur": 73.12,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -8728,7 +8728,7 @@
       "name": "Xylem Inc.",
       "sector": "Industrials",
       "asset_class": "aktie",
-      "price_eur": 89.9,
+      "price_eur": 89.84,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
@@ -8745,7 +8745,7 @@
       "name": "Yum! Brands",
       "sector": "Consumer Discretionary",
       "asset_class": "aktie",
-      "price_eur": 151.58,
+      "price_eur": 151.48,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -8762,7 +8762,7 @@
       "name": "Zebra Technologies",
       "sector": "Information Technology",
       "asset_class": "aktie",
-      "price_eur": 306.37,
+      "price_eur": 306.18,
       "cluster": "C",
       "cluster_reason": "Kein klarer Trend."
     },
@@ -8779,7 +8779,7 @@
       "name": "Zimmer Biomet",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 96.23,
+      "price_eur": 96.17,
       "cluster": "B",
       "cluster_reason": "Ruecksetzer im intakten Aufwaertstrend: nahe SMA50 oder RSI unter 40."
     },
@@ -8796,71 +8796,71 @@
       "name": "Zoetis",
       "sector": "Health Care",
       "asset_class": "aktie",
-      "price_eur": 76.4,
+      "price_eur": 76.35,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
     {
       "symbol": "BTC-USD",
-      "price_usd": 45629.51,
-      "sma50": 58944.4,
-      "sma200": 68719.11,
-      "rsi14": 35.1,
-      "atr14": 2762.89,
-      "momentum_pct": -29.3,
-      "rel_strength_pct": -29.6,
-      "dist_to_sma50_pct": -22.6,
+      "price_usd": 46916.86,
+      "sma50": 58336.29,
+      "sma200": 68645.85,
+      "rsi14": 40.4,
+      "atr14": 2809.78,
+      "momentum_pct": -27.5,
+      "rel_strength_pct": -27.8,
+      "dist_to_sma50_pct": -19.6,
       "name": "Bitcoin",
       "sector": "Krypto",
       "asset_class": "krypto",
-      "price_eur": 42681.84,
+      "price_eur": 43857.88,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
     {
       "symbol": "ETH-USD",
-      "price_usd": 1508.43,
-      "sma50": 1722.39,
-      "sma200": 2036.9,
-      "rsi14": 46.1,
-      "atr14": 95.58,
-      "momentum_pct": -21.1,
-      "rel_strength_pct": -21.4,
-      "dist_to_sma50_pct": -12.4,
+      "price_usd": 1510.83,
+      "sma50": 1707.17,
+      "sma200": 2036.43,
+      "rsi14": 46.7,
+      "atr14": 94.19,
+      "momentum_pct": -21.2,
+      "rel_strength_pct": -21.5,
+      "dist_to_sma50_pct": -11.5,
       "name": "Ethereum",
       "sector": "Krypto",
       "asset_class": "krypto",
-      "price_eur": 1410.99,
+      "price_eur": 1412.32,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
     {
       "symbol": "SOL-USD",
-      "price_usd": 58.03,
-      "sma50": 70.34,
-      "sma200": 85.04,
-      "rsi14": 40.0,
-      "atr14": 3.61,
-      "momentum_pct": -23.6,
-      "rel_strength_pct": -23.9,
-      "dist_to_sma50_pct": -17.5,
+      "price_usd": 58.4,
+      "sma50": 69.67,
+      "sma200": 85.02,
+      "rsi14": 41.0,
+      "atr14": 3.56,
+      "momentum_pct": -24.2,
+      "rel_strength_pct": -24.5,
+      "dist_to_sma50_pct": -16.2,
       "name": "Solana",
       "sector": "Krypto",
       "asset_class": "krypto",
-      "price_eur": 54.28,
+      "price_eur": 54.59,
       "cluster": "D",
       "cluster_reason": "Trendbruch: Kurs unter SMA200 (2 Tage bestaetigt), SMA50 unter SMA200 oder negatives 6-Monats-Momentum."
     },
     {
       "symbol": "XRP-USD",
       "price_usd": 0.76,
-      "sma50": 0.93,
+      "sma50": 0.92,
       "sma200": 1.16,
-      "rsi14": 36.5,
+      "rsi14": 38.3,
       "atr14": 0.04,
-      "momentum_pct": -24.6,
-      "rel_strength_pct": -24.9,
-      "dist_to_sma50_pct": -18.4,
+      "momentum_pct": -23.8,
+      "rel_strength_pct": -24.1,
+      "dist_to_sma50_pct": -16.8,
       "name": "XRP",
       "sector": "Krypto",
       "asset_class": "krypto",
